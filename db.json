@@ -14,13 +14,7 @@
       "title": "Happy birthday!",
       "body": "Sydney, \nHappy Birthday! Wishing you a year filled with joy, good health, and all the excitement as you get ready to welcome your little one. Hope you feel extra celebrated today. You deserve it!🎁🎉🎂🥳"
     },
-    {
-      "id": 1,
-      "userName": "Maximilian Schwarzmüller",
-      "title": "Do yourself a favor and learn React!",
-      "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
-      "votes": 0
-    },
+   
     {
       "id": 2,
       "userName": "Maximilian Schwarzmüller",
